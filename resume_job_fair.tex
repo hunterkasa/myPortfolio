@@ -1,0 +1,125 @@
+%-------------------------
+% Resume in LaTeX
+% Author: Kazi Shoiab Ahmed Saad
+% Modeled after Israfil Diganta's template
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Kazi Shoiab Ahmed Saad} \\ \vspace{4pt}
+    \small 
+    \faEnvelope\ \href{mailto:hunterkasa@gmail.com}{hunterkasa@gmail.com} $|$ 
+    \faPhone\ +8801516566669 $|$ 
+    \faLinkedin\ \href{https://linkedin.com/in/hunterkasa}{Kazi Shoiab Ahmed Saad} $|$ 
+    \faGithub\ \href{https://github.com/hunterkasa}{hunterkasa} $|$ 
+    \faGlobe\ \href{https://hunterkasa-eportfolio.vercel.app}{Portfolio}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \vspace{1pt}
+  \textbf{Instructor (ACM ICPC Trainer) / Student Mentor} \hfill \textit{Dhaka, Bangladesh} \\
+  \textit{American International University-Bangladesh} \hfill \textit{Apr 2024 -- Present}
+  \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=1pt, parsep=0pt, topsep=2pt]
+    \item Mentored ACM ICPC teams and collegiate peers in Data Structures, Advanced Algorithms, Graph Theory, and Dynamic Programming.
+    \item Curated competitive programming problem sets, authored comprehensive editorials, and conducted post-contest review sessions for collegiate bootcamps.
+    \item Coached aspiring competitors on asymptotic optimization, debug strategies, and problem-solving intuition across national arenas.
+  \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \vspace{1pt}
+  \textbf{American International University-Bangladesh} \hfill \textit{Jan 2023 -- Expected Apr 2027} \\
+  \textit{Bachelor of Science in Computer Science \& Engineering (Information Systems) $\cdot$ CGPA: 3.60 / 4.00} \hfill \textit{Dhaka, Bangladesh}
+
+%-----------COMPETITIVE PROGRAMMING ACHIEVEMENT-----------
+\section{Competitive Programming Achievement}
+  \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=1.5pt, parsep=0pt, topsep=2pt]
+    \item ICPC Asia Dhaka Regional Preliminary Contest 2025: Rank \textbf{35th} \faExternalLink* nationally among elite university teams across Bangladesh.
+    \item AIUB Intra University Programming Contest 2024: \textbf{Runner-Up (2nd Place)} \faExternalLink* out of 100+ competing engineering teams.
+    \item National Collegiate IUPC Standings: Rank \textbf{15th} at CUET IUPC 2025, \textbf{15th} at IUT IUPC, \textbf{19th} at Metropolitan University IUPC 2025, \textbf{26th} at SUST IUPC 2025, and \textbf{29th} at NSUCEC Cybernauts IUPC \faExternalLink*.
+    \item Codeforces max rating \textbf{Expert- 1618} \faExternalLink*, LightOJ \textbf{236 solves} \faExternalLink*, and solved \textbf{4,300+ problems} across multiple online judges (Codeforces, AtCoder, CSES, LightOJ, Toph).
+  \end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \vspace{1pt}
+  \textbf{CodeCafe: Online \& Offline Competitive Programming Platform} \hfill \textit{github.com/hunterkasa/CodeCafe}
+  \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=1pt, parsep=0pt, topsep=1pt]
+    \item Engineered a high-performance contest platform supporting full problem lifecycle management (solving, authoring, curation, and test-case verification) using PHP, MySQL, JavaScript, and HTML/CSS.
+    \item Architected role-based access control, timed contest creation modules, live dynamic scoreboards, and secured sandbox evaluation for competitive programming workflows.
+  \end{itemize}
+  \vspace{2pt}
+
+  \textbf{Online Examination Management System} \hfill \textit{github.com/hunterkasa/Online-Exam-System}
+  \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=1pt, parsep=0pt, topsep=1pt]
+    \item Designed an enterprise assessment platform enabling instructors to schedule time-delimited exams with automated grading, multi-tier security, and real-time submission tracking.
+    \item Implemented normalized relational persistence with Entity Framework Core, role-based authorization, and RESTful service contracts using ASP.NET Core, C\#, and PostgreSQL.
+  \end{itemize}
+  \vspace{2pt}
+
+  \textbf{Cross-Domain Knowledge Mapping for Medical AI} \hfill \textit{github.com/hunterkasa/med-ai-mapping}
+  \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=1pt, parsep=0pt, topsep=1pt]
+    \item Developed graph and vector embedding pipelines linking heterogeneous biomedical concepts across disjoint clinical datasets using Python and machine learning algorithms.
+    \item Analyzed multi-dimensional semantic similarity to enhance domain-specific diagnostic retrieval and knowledge synthesis for clinical decision support.
+  \end{itemize}
+
+%-----------TECHNOLOGIES-----------
+\section{Technologies}
+  \vspace{1pt}
+  \textbf{Languages:} C++, C\#, Java, Python, C, JavaScript, PHP, SQL, x86 Assembly, HTML5, CSS3. \\ \vspace{2pt}
+  \textbf{Technologies:} ASP.NET Core, Entity Framework Core, PostgreSQL, MySQL, Docker, Git, Linux, Tailwind CSS, OpenGL (GLUT), RESTful APIs.
+
+%-----------REFERENCES-----------
+\section{References}
+  \vspace{1pt}
+  \textbf{Israfil Diganta} \hfill \textit{Dhaka, Bangladesh} \\
+  \textit{Senior Software Engineer, Enosis Solutions $\cdot$ israfildiganta123@gmail.com $\cdot$ +880 1681-590321}
+
+\vspace{6pt}
+\begin{center}
+  \footnotesize \textit{Kazi Shoiab Ahmed Saad -- Page 1 of 1}
+\end{center}
+
+\end{document}
