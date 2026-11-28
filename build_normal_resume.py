@@ -211,7 +211,7 @@ def build_normal_resume():
         <span class="meta-right">Dhaka, Bangladesh</span>
       </div>
       <ul class="bullets">
-        <li><b>CGPA: 3.60 / 4.00</b> <span class="sep">|</span> Recipient of <b>5x Dean's List Award</b> for consistent academic excellence (Scholarship).</li>
+        <li><b>CGPA: 3.60 / 4.00</b> <span class="sep">|</span> Recipient of <b>5x Dean's List Award</b> for consistent academic excellence.</li>
       </ul>
     </div>
   </div>

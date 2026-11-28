@@ -287,7 +287,7 @@ def generate_version_1():
         <span class="location">Dhaka, Bangladesh</span>
       </div>
       <ul class="bullets">
-        <li>Recipient of <b>5x Dean's List Honor Award</b> (Academic Excellence Merit Scholarship).</li>
+        <li>Recipient of <b>5x Dean's List Honor Award</b> for consistent academic excellence.</li>
       </ul>
     </div>
   </div>
@@ -639,7 +639,7 @@ def generate_version_2():
         <span class="location">Dhaka, Bangladesh</span>
       </div>
       <ul class="bullets">
-        <li>Recipient of <b>5x Dean's List Honor Award</b> (Academic Excellence Merit Scholarship).</li>
+        <li>Recipient of <b>5x Dean's List Honor Award</b> for consistent academic excellence.</li>
       </ul>
     </div>
   </div>
@@ -825,7 +825,7 @@ def generate_tex_files():
   \textbf{American International University-Bangladesh} \hfill \textit{Jan 2023 -- Expected Apr 2027} \\
   \textit{Bachelor of Science in Computer Science \& Engineering (Information Systems) $\cdot$ CGPA: 3.60 / 4.00} \hfill \textit{Dhaka, Bangladesh}
   \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=0pt, parsep=0pt, topsep=1pt]
-    \item Recipient of \textbf{5x Dean's List Honor Award} (Academic Excellence Merit Scholarship).
+    \item Recipient of \textbf{5x Dean's List Honor Award} for consistent academic excellence.
   \end{itemize}
 
 \section{Competitive Programming Achievement}
@@ -931,7 +931,7 @@ def generate_tex_files():
   \textbf{American International University-Bangladesh} \hfill \textit{Jan 2023 -- Expected Apr 2027} \\
   \textit{Bachelor of Science in Computer Science \& Engineering (Information Systems) $\cdot$ CGPA: 3.60 / 4.00} \hfill \textit{Dhaka, Bangladesh}
   \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=0pt, parsep=0pt, topsep=1pt]
-    \item Recipient of \textbf{5x Dean's List Honor Award} (Academic Excellence Merit Scholarship).
+    \item Recipient of \textbf{5x Dean's List Honor Award} for consistent academic excellence.
   \end{itemize}
 
 \section{Competitive Programming Achievement}
