@@ -306,7 +306,7 @@ def generate_version_1():
       <li>
         AIUB Intra University Programming Contest 2024: <b>Runner-Up (2nd Place)</b>
         <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        out of 100+ competing engineering teams.
+        out of 100+ competitors (Solo Contest).
       </li>
       <li>
         National Collegiate Programming Contests (IUPC): Rank <b>15th</b> at CUET IUPC 2025, <b>15th</b> at IUT IUPC, <b>19th</b> at Metropolitan University IUPC 2025, <b>26th</b> at SUST IUPC 2025, and <b>29th</b> at NSUCEC Cybernauts IUPC
@@ -658,7 +658,7 @@ def generate_version_2():
       <li>
         AIUB Intra University Programming Contest 2024: <b>Runner-Up (2nd Place)</b>
         <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        out of 100+ competing engineering teams.
+        out of 100+ competitors (Solo Contest).
       </li>
       <li>
         National Collegiate Programming Contests (IUPC): Rank <b>15th</b> at CUET IUPC 2025, <b>15th</b> at IUT IUPC, <b>19th</b> at Metropolitan University IUPC 2025, <b>26th</b> at SUST IUPC 2025, and <b>29th</b> at NSUCEC Cybernauts IUPC
@@ -831,7 +831,7 @@ def generate_tex_files():
 \section{Competitive Programming Achievement}
   \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=1pt, parsep=0pt, topsep=1.5pt]
     \item ICPC Asia Dhaka Regional Preliminary Contest 2025: Ranked \textbf{35th} \faExternalLink* nationally among top university teams across Bangladesh.
-    \item AIUB Intra University Programming Contest 2024: \textbf{Runner-Up (2nd Place)} \faExternalLink* out of 100+ competing engineering teams.
+    \item AIUB Intra University Programming Contest 2024: \textbf{Runner-Up (2nd Place)} \faExternalLink* out of 100+ competitors (Solo Contest).
     \item National Collegiate Programming Contests (IUPC): Rank \textbf{15th} at CUET IUPC 2025, \textbf{15th} at IUT IUPC, \textbf{19th} at Metropolitan University IUPC 2025, \textbf{26th} at SUST IUPC 2025, and \textbf{29th} at NSUCEC Cybernauts IUPC \faExternalLink*.
     \item Online Judges: Codeforces max rating \textbf{Expert- 1618} \faExternalLink*, LightOJ \textbf{236 solves}, and solved \textbf{4,300+ problems} across multiple online judges (Codeforces, AtCoder, CSES, LightOJ, Toph).
   \end{itemize}
@@ -937,7 +937,7 @@ def generate_tex_files():
 \section{Competitive Programming Achievement}
   \begin{itemize}[leftmargin=12pt, label=$\circ$, itemsep=1pt, parsep=0pt, topsep=1.5pt]
     \item ICPC Asia Dhaka Regional Preliminary Contest 2025: Ranked \textbf{35th} \faExternalLink* nationally among top university teams across Bangladesh.
-    \item AIUB Intra University Programming Contest 2024: \textbf{Runner-Up (2nd Place)} \faExternalLink* out of 100+ competing engineering teams.
+    \item AIUB Intra University Programming Contest 2024: \textbf{Runner-Up (2nd Place)} \faExternalLink* out of 100+ competitors (Solo Contest).
     \item National Collegiate Programming Contests (IUPC): Rank \textbf{15th} at CUET IUPC 2025, \textbf{15th} at IUT IUPC, \textbf{19th} at Metropolitan University IUPC 2025, \textbf{26th} at SUST IUPC 2025, and \textbf{29th} at NSUCEC Cybernauts IUPC \faExternalLink*.
     \item Online Judges: Codeforces max rating \textbf{Expert- 1618} \faExternalLink*, LightOJ \textbf{236 solves}, and solved \textbf{4,300+ problems} across multiple online judges (Codeforces, AtCoder, CSES, LightOJ, Toph).
   \end{itemize}
