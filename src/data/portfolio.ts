@@ -269,8 +269,8 @@ export const portfolioData: PortfolioData = {
       placement: "Runner-Up (2nd Place)",
       standingNumber: 2,
       category: "Intra-University",
-      description: "Secured 2nd place overall in the premier solo competitive programming championship at AIUB.",
-      metrics: "Runner-Up Finalist (Solo Contest)",
+      description: "Secured 2nd place overall in the premier individual competitive programming championship at AIUB.",
+      metrics: "Runner-Up Finalist (Individual Contest)",
     },
     {
       title: "CUET IUPC 2025",
