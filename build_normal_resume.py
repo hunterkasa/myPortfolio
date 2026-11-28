@@ -35,36 +35,30 @@ def build_normal_resume():
   /* Header */
   .header {
     text-align: center;
-    margin-bottom: 8px;
+    margin-bottom: 9px;
   }
 
   .name {
     font-size: 21pt;
     font-weight: bold;
     letter-spacing: -0.2px;
-    margin-bottom: 3px;
+    margin-bottom: 3.5px;
     color: #000;
   }
 
   .contact-line {
-    font-size: 9.2pt;
+    font-size: 9.3pt;
     color: #111;
-    margin-bottom: 2px;
   }
 
-  .links-line {
-    font-size: 9pt;
-    color: #222;
-  }
-
-  .links-line a {
+  .contact-line a {
     color: #000;
     text-decoration: none;
   }
 
   .sep {
-    margin: 0 4px;
-    color: #555;
+    margin: 0 5px;
+    color: #444;
   }
 
   /* Section Styles */
@@ -195,13 +189,9 @@ def build_normal_resume():
   <div class="header">
     <div class="name">Kazi Shoiab Ahmed Saad</div>
     <div class="contact-line">
-      Dhaka, Bangladesh <span class="sep">|</span>
       hunterkasa@gmail.com <span class="sep">|</span>
-      +880 1516-566669
-    </div>
-    <div class="links-line">
+      +880 1516-566669 <span class="sep">|</span>
       github.com/hunterkasa <span class="sep">|</span>
-      linkedin.com/in/hunterkasa <span class="sep">|</span>
       hunterkasa-eportfolio.vercel.app
     </div>
   </div>
